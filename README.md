@@ -1,0 +1,2 @@
+# VOIS_AICTE_Oct2025_MajorProject_DHARSHAN_R
+Content Trends Analysis for Strategic Recommendations
